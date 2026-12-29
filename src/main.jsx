@@ -130,7 +130,7 @@ function App() {
 
     <p>
       Si querés tener un detalle conmigo,
-      podés hacerlo al CBU:
+      podés hacerlo al alias:
     </p>
 
     <strong>CHNahuel09</strong>
