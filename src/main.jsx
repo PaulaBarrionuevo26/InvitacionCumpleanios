@@ -130,7 +130,7 @@ function App() {
 
     <p>
       Si querés tener un detalle conmigo,
-      podés hacerlo al alias:
+      podés hacerlo a través de mi alias:
     </p>
 
     <strong>CHNahuel09</strong>
