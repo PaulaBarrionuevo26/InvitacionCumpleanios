@@ -525,15 +525,22 @@ h1 {
    INFORMACIÓN DEL EVENTO
 ========================================= */
 
-.details {
-  width: min(100%, 330px);
+/* =========================================
+   INFORMACIÓN DEL EVENTO - TARJETA AZUL
+========================================= */
 
-  margin: 0 auto;
+.details {
+  width: min(100%, 340px);
+  margin: 25px auto 0;
+  padding: 8px 18px;
+
+  background: #142542;
+  border: 1px solid rgba(228, 189, 112, 0.55);
+  border-radius: 12px;
+
+  box-shadow: 0 8px 20px rgba(20, 37, 66, 0.15);
 
   text-align: left;
-
-  border-top: 1px solid #dce1e8;
-
   animation: fade-up .9s 1s both;
 }
 
@@ -544,31 +551,34 @@ h1 {
   align-items: center;
   gap: 15px;
 
-  border-bottom: 1px solid #dce1e8;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 
-  color: #46546a;
-
+  color: rgba(255, 255, 255, 0.85);
   font-size: 13px;
   letter-spacing: .01em;
+}
+
+.detail:last-child {
+  border-bottom: none;
 }
 
 .detail-icon {
   width: 27px;
   flex: 0 0 27px;
 
-  color: #263e63;
+  color: #e4bd70;
 
   display: grid;
   place-items: center;
 }
 
 .detail strong {
-  color: #192b49;
+  color: #ffffff;
   font-weight: 700;
 }
 
 .detail .muted {
-  color: #718096;
+  color: #c1cad8;
 }
 
 .location {
@@ -583,8 +593,9 @@ h1 {
 
 .location small {
   font-size: 11px;
-  color: #788497;
+  color: #c1cad8;
 }
+
 
 /* =========================================
    PIE DE INVITACIÓN
@@ -968,4 +979,61 @@ h1 {
 
 .bottom-note svg {
   color: #e4bd70;
+}
+
+.footer {
+  margin-top: 22px;
+  color: #8290a5;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-align: center;
+  font-weight: 400;
+}
+
+.footer strong {
+  color: #e4bd70;
+  font-weight: 600;
+}
+
+
+.alias-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.alias-container strong {
+  margin-bottom: 0;
+  color: #192b49;
+  font-size: 18px;
+  letter-spacing: .08em;
+}
+
+.copy-alias {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border: 1px solid #d4ad66;
+  border-radius: 7px;
+  background: #f8f5ed;
+  color: #b58a3d;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.copy-alias:hover {
+  background: #142542;
+  color: #e4bd70;
+  transform: scale(1.08);
+}
+
+.copy-feedback {
+  display: block;
+  color: #28764b;
+  font-size: 11px;
+  font-weight: 600;
+  margin: -3px 0 10px;
 }

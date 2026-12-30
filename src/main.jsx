@@ -9,7 +9,8 @@ import {
   PartyPopper,
   Sparkles,
   Gift,
-  X
+  Copy,
+  Check
 } from 'lucide-react';
 
 import './style.css';
@@ -27,6 +28,7 @@ function Detail({ icon: Icon, children, className = '' }) {
 
 function App() {
   const [showGiftMessage, setShowGiftMessage] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -35,6 +37,19 @@ function App() {
 
     return () => clearTimeout(timer);
   }, []);
+
+  const copyAlias = async () => {
+    try {
+      await navigator.clipboard.writeText('CHNahuel09');
+      setCopied(true);
+  
+      setTimeout(() => {
+        setCopied(false);
+      }, 2000);
+    } catch (error) {
+      console.error('No se pudo copiar el alias:', error);
+    }
+  };
 
   return (
     <main className="page">
@@ -116,14 +131,6 @@ function App() {
 
   <div className="gift-bubble">
 
-    <button
-      className="close-gift"
-      onClick={() => setShowGiftMessage(false)}
-      aria-label="Cerrar mensaje"
-    >
-      <X size={15} />
-    </button>
-
     <span className="bubble-gift">
       <Gift size={19} />
     </span>
@@ -133,7 +140,20 @@ function App() {
       podés hacerlo a través de mi alias:
     </p>
 
-    <strong>CHNahuel09</strong>
+    <div className="alias-container">
+  <strong>CHNahuel09</strong>
+
+  <button
+    className="copy-alias"
+    onClick={copyAlias}
+    aria-label="Copiar alias"
+    title="Copiar alias"
+  >
+    {copied ? <Check size={17} /> : <Copy size={17} />}
+  </button>
+</div>
+
+  {copied && <span className="copy-feedback">¡Alias copiado! 💙</span>}
 
     <small>
       ¡Pero lo más importante es compartir
@@ -143,13 +163,6 @@ function App() {
   </div>
 
 </div>
-
-{/* INFORMACIÓN DEL EVENTO */}
-
-<div className="details">
-</div>
-
-
         {/* INFORMACIÓN DEL EVENTO */}
 
         <div className="details">
@@ -181,8 +194,8 @@ function App() {
       </section>
 
       <div className="footer">
-        18 · CHRISTIAN · 18
-      </div>
+    Realizado por <strong>Paula Barrionuevo</strong> · Todos los derechos reservados © 2026
+  </div>
 
     </main>
   );
