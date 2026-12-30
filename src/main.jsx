@@ -183,6 +183,12 @@ function App() {
 
         </div>
 
+
+        <div className="drink-note">
+          <span className="drink-icon">🥂</span>
+          Si vas a consumir alcohol, recordá traer tu propia bebida.
+        </div>
+
         {/* PIE */}
 
             <div className="bottom-note">
