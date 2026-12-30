@@ -173,7 +173,7 @@ function App() {
 
           <Detail icon={Clock3}>
             <strong>22:00 hs</strong>
-            <span className="muted"> hasta las 06:00 hs</span>
+            <span className="muted"> hasta las 07:00 hs</span>
           </Detail>
 
           <Detail icon={MapPin} className="location">
