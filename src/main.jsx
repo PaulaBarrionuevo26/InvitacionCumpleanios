@@ -168,7 +168,7 @@ function App() {
         <div className="details">
 
           <Detail icon={CalendarDays}>
-            Sábado <strong>9 de enero de 2026</strong>
+            Sábado <strong>9 de enero de 2027</strong>
           </Detail>
 
           <Detail icon={Clock3}>
@@ -200,7 +200,7 @@ function App() {
       </section>
 
       <div className="footer">
-    Realizado por <strong>Paula Barrionuevo</strong> · Todos los derechos reservados © 2026
+    Realizado por <strong>Paula Barrionuevo</strong> · Todos los derechos reservados © 2027
   </div>
 
     </main>
